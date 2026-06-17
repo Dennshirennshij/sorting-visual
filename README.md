@@ -1,3 +1,4 @@
+# Deprecated. Not maintained. 
 # Sorting visual
 ## How to implement your own sorting algorithm
  - Take the provided compiled jar file and add it to your dependencies in your IDE
